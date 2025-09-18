@@ -17,9 +17,12 @@ session_start();
                 <div class="navbar">
                     <ul>
                         <li><a class="active" href="index.php">HOME</a></li>
-                        <?php(!isset($_SESSION['user_id'])): ?>
-                            <li><a href="register.php">REGISTER</a></li>
-                            <li><a href="signin.php">SIGN IN</a></li>
+                        <?php if (isset($_SESSION['user_id'])) { ?>
+                        <li><a href="logout.php">LOGOUT</a></li>
+                            <?php } else { ?>
+                                <li><a href="register.php">REGISTER</a></li>
+                                <li><a href="signin.php">SIGN IN</a></li>
+                            <?php } ?>
                     </ul>
                 </div>
             </div>
