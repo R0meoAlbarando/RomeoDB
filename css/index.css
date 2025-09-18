@@ -1,0 +1,265 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container styles */
+.wrapper {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.container {
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    overflow: hidden; /* Ensures the rounded corners show properly */
+}
+
+/* Header styles */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15px;
+    background-color: #8ef5e2;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    color: #333;
+    margin: 0;
+    padding: 0 15px;
+    font-weight: bolder;
+}
+
+.header h1 span {
+    color: #0aab85;
+    font-weight: bolder;
+}
+
+/* Navigation styles */
+.navbar ul {
+    display: flex;
+    list-style: none;
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    display: block;
+    text-decoration: none;
+    color: #1b1b1b;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover{
+    color: white;
+    border-radius: 15px;
+    text-decoration: underline;
+}
+
+.navbar ul li a.active,
+.textfield h1 {
+  font-weight: bold;
+  text-align: center;
+  text-decoration: underline;
+  background-color: #0aab85;
+  border-radius: 15px;
+  color: white;
+}
+
+/* Content section */
+.content {
+    display: flex;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+label{
+    font-weight: bold;
+}
+
+.image {
+    flex: 1;
+    text-align: center;
+}
+
+.image img {
+    max-width: 100%;
+    height: auto;
+    max-height: 500px;
+    margin-left: 200px;
+}
+
+.content-logo {
+    flex: 1;
+    padding: 0 20px;
+    margin-left: 200px;
+}
+
+.content-logo h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.content-logo h1 span {
+    color: #0aab85;
+}
+
+.content-logo p {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+/* Button styles */
+.button {
+    display: inline-block;
+    background-color: #0aab85;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button a {
+    color: white;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #57e0c0;
+}
+
+/* Responsive breakpoints */
+@media screen and (max-width: 992px) {
+    .content {
+        padding: 30px 15px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 15px;
+        width: 100%;
+    }
+
+    .navbar ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar ul li a {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .content {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 15px;
+    }
+
+    .image, .content-logo {
+        flex: none;
+        width: 100%;
+    }
+
+    .image {
+        margin-bottom: 30px;
+    }
+
+    .content-logo {
+        padding: 0;
+    }
+
+    .content-logo p {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .navbar li a {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    .content-logo h1 {
+        font-size: 2rem;
+    }
+
+    .content-logo p {
+        font-size: 0.9rem;
+    }
+
+    .button {
+        padding: 10px 20px;
+    }
+}
+
+/* Accessibility and Print Styles */
+@media print {
+    body {
+        background-color: white;
+    }
+
+    .navbar, .button {
+        display: none;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .header h1, .content-logo h1 {
+        color: black;
+    }
+
+    .navbar ul li a {
+        color: black;
+        border-bottom: 2px solid black;
+    }
+
+    .button {
+        background-color: black;
+        color: white;
+    }
+}

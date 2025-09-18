@@ -1,0 +1,310 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Container styles */
+.wrapper {
+  width: 100%;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Header styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 15px;
+  background-color: #8ef5e2;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #333;
+  margin: 0;
+  padding: 0 15px;
+  font-weight: bolder;
+}
+
+.header h1 span {
+  color: #0aab85;
+  font-weight: bolder;
+}
+
+/* Navigation styles */
+.navbar ul {
+  display: flex;
+  list-style: none;
+  background-color: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  display: block;
+  text-decoration: none;
+  color: #1b1b1b;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  background-color: transparent;
+}
+
+.navbar ul li a:hover {
+  color: white;
+  border-radius: 15px;
+  text-decoration: underline;
+}
+
+.navbar ul li a.active {
+  font-weight: bold;
+  text-align: center;
+  text-decoration: underline;
+  background-color: #0aab85;
+  border-radius: 15px;
+  color: white;
+}
+
+/* Content section */
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+  flex: 1;
+}
+
+/* Sign-in form styles */
+.textfield {
+  width: 100%;
+  max-width: 400px;
+  margin: 50px auto;
+  box-sizing: border-box;
+  background-color: whitesmoke;
+  text-align: center;
+  padding: 50px 20px 40px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  border-top: 20px solid #0aab85;
+  overflow: hidden;
+}
+
+.textfield h1 {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.note {
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.it {
+  font-weight: bold;
+  color: #0aab85;
+  text-align: center;
+}
+
+/* Form element styles */
+input[type=text], input[type=password] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0 20px 0;
+  box-sizing: border-box;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #0aab85;
+  width: 100%;
+  padding: 15px;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: 300;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+  background-color: #8ef5e2;
+  color: black;
+}
+
+.checkbox {
+  text-align: left;
+  padding-right: 100px;
+}
+
+.right {
+  float: right;
+  color: blue;
+  cursor: pointer;
+}
+
+.text1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 0 40px 0;
+}
+
+/* Message styles */
+.error-message {
+  background-color: #ffdddd;
+  color: #f44336;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.success-message {
+  background-color: #ddffdd;
+  color: #4CAF50;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Responsive breakpoints */
+@media screen and (max-width: 768px) {
+  .header {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .navbar ul {
+      flex-direction: column;
+      align-items: center;
+      margin-top: 15px;
+      width: 100%;
+  }
+
+  .navbar ul li {
+      width: 100%;
+      text-align: center;
+  }
+
+  .navbar ul li a {
+      width: 100%;
+      padding: 10px;
+  }
+
+  .textfield {
+      width: 90%;
+      margin: 20px auto;
+      padding: 30px 15px;
+  }
+
+  .text1 {
+      flex-direction: column;
+      align-items: flex-start;
+  }
+
+  .right {
+      float: none;
+      margin-top: 10px;
+  }
+
+  button {
+      font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .textfield h1 {
+      font-size: 1.5rem;
+  }
+
+  input[type=text], input[type=password] {
+      padding: 10px;
+  }
+
+  button {
+      font-size: 15px;
+      padding: 12px;
+  }
+  
+  .textfield {
+      padding: 25px 15px;
+  }
+}
+
+/* Small height screens */
+@media screen and (max-height: 700px) {
+  .textfield {
+      margin: 20px auto;
+      padding: 25px 15px;
+  }
+}
+
+/* Accessibility and Print Styles */
+@media print {
+  body {
+      background-color: white;
+  }
+
+  .navbar, .button {
+      display: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .header h1, .textfield h1 {
+      color: black;
+  }
+
+  .navbar ul li a {
+      color: black;
+      border-bottom: 2px solid black;
+  }
+
+  button {
+      background-color: black;
+      color: white;
+  }
+}
